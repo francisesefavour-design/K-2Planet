@@ -1,0 +1,18 @@
+{
+  "current_prefix_idx": 10,
+  "completed_prefixes": [
+    "0x00",
+    "0x01",
+    "0x02",
+    "0x03",
+    "0x04",
+    "0x05",
+    "0x06",
+    "0x07",
+    "0x08",
+    "0x09"
+  ],
+  "total_generated": 9000000,
+  "user_complete": false,
+  "last_update": "2026-03-12T23:36:55.669581"
+}
